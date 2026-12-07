@@ -1239,6 +1239,12 @@ p:last-child {
     color: #385066;
     font-size: 0.72rem;
     font-weight: 700;
+    text-decoration: none;
+}
+
+a.affiliation-mark:hover {
+    border-color: #9ca9b3;
+    color: var(--navy);
 }
 
 .affiliation-mark img {

@@ -27,21 +27,21 @@ description: "Research projects by Nate Yichai HUANG in financial engineering, g
     <div class="project-list">
         <article class="project-detail project-detail-featured option-audit-card">
             <figure class="project-visual contain option-audit-summary">
-                <img src="{{ '/assets/images/research/option-audit-summary.png' | relative_url }}" alt="Overview of the option-market audit pipeline, representation audit, generator diagnostics, and real-market validation">
+                <img src="{{ '/assets/images/research/option-audit-poster.png' | relative_url }}" alt="Poster summarizing data and physical-law learning, risk-neutral construction and audit, and held-out validation for a generative option model">
             </figure>
             <div class="project-copy">
                 <div class="research-meta"><span>Financial Systems · Risk Analysis</span><span>Oct 2026–present</span></div>
-                <div class="project-affiliation" aria-label="University of California, Berkeley">
-                    <span class="affiliation-mark"><img src="{{ '/assets/images/badges/uc-berkeley.png' | relative_url }}" alt="">UC Berkeley</span>
+                <div class="project-affiliation" aria-label="GitHub profile">
+                    <a class="affiliation-mark" href="https://github.com/yichai1108" target="_blank" rel="noopener"><img src="{{ '/assets/images/badges/github.svg' | relative_url }}" alt="">GitHub</a>
                 </div>
-                <h2>Auditing Risk-Neutral Generative Models for Option Markets</h2>
-                <p>Developing a framework for auditing diffusion-based SPX option-surface generators and risk-neutral pricing kernels, with emphasis on model reliability and risk-premium identification.</p>
+                <h2>Where Does the Risk Premium Come From? Auditing Generative Risk-Neutral Option Models</h2>
+                <p>An audit of generative option models that construct a risk-neutral measure by reweighting paths from a learned physical generator. A Heston oracle locates premium errors before the resulting pricing kernels are tested on held-out SPX options.</p>
                 <ul>
-                    <li>Built an end-to-end pipeline using 47.4 million SPX option quotes from OptionMetrics and Heston ground-truth simulations.</li>
-                    <li>Disentangles surface representation error, finite-sample entropy bias, and generator misspecification.</li>
-                    <li>Evaluates predictive calibration, no-arbitrage consistency, and out-of-sample pricing-kernel validity against autoregressive and Gaussian benchmarks.</li>
+                    <li>Builds a four-cloud projection audit around 47.4 million SPX quotes, with independent samples for fitting, tolerance selection, normalization, and evaluation.</li>
+                    <li>Shows that conditional diffusion models can beat AR(1) forecasts while missing a true one-day premium of about 1.6 bp by 20–29 bp.</li>
+                    <li>In the 1996–2003 confirmatory sample, the primary kernel has reliable normalizers on 43.5% of dates and is rejected by delta-hedged held-out gains (p = 0.003).</li>
                 </ul>
-                <div class="chip-row"><span>Diffusion models</span><span>SPX options</span><span>Entropic projection</span><span>Risk premia</span></div>
+                <div class="chip-row"><span>SPX options</span><span>Generative models</span><span>Entropic projection</span><span>Pricing kernels</span></div>
             </div>
         </article>
 
